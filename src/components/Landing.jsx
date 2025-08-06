@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import LandingImg from "/src/assets/images/landing-img.png";
+import LandingImg from "/images/landing-img.png";
 function Landing() {
   return (
     <section className="bg-[#1c2230]">
@@ -33,10 +33,7 @@ function Landing() {
         </div>
       </div>
       <div className="w-full h-[200px]">
-        <img
-          src="/src/assets/images/bg-curvy-desktop.svg"
-          className="w-full h-full"
-        />
+        <img src="/images/bg-curvy-desktop.svg" className="w-full h-full" />
       </div>
     </section>
   );
